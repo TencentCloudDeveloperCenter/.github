@@ -1,6 +1,6 @@
 # Tencent Cloud Developer Center
 
-Practical guides and developer resources for Tencent Cloud International. Explore the [Tencent Cloud International website](https://www.tencentcloud.com/?fromSource=intl.26045405.26045405.26045405&utm_medium=social&utm_id=intl.26045405.26045405.26045405) for products, documentation, and pricing.
+Practical guides and developer resources for Tencent Cloud International. Explore the [Tencent Cloud International website](https://www.tencentcloud.com/?fromSource=intl.26046175.26046175.26046175&utm_medium=social&utm_id=intl.26046175.26046175.26046175) for products, documentation, and pricing.
 
 ## Developer case library
 
