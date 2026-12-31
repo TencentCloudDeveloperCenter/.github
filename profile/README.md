@@ -6,6 +6,19 @@ Practical guides and developer resources for Tencent Cloud International. Explor
 
 Explore [developer cases](https://github.com/TencentCloudDeveloperCenter/developer-cases) across products and developer tasks. Builders can [contribute a case](https://github.com/TencentCloudDeveloperCenter/developer-cases/blob/main/CONTRIBUTING.md) from their own project, and our team can curate a case page that credits the original creator. The project can stay in the creator’s repository.
 
+### Meet Our Contributors
+
+<table>
+  <tr>
+    <td align="center" width="100"><a href="https://github.com/kairwang01"><img src="https://avatars.githubusercontent.com/u/38762041?v=4" alt="Kair Wang" width="72" height="72"></a></td>
+    <td>
+      <strong>Kair Wang</strong> · <a href="https://github.com/kairwang01">@kairwang01</a><br>
+      Kair uses WorkBuddy to prioritize support tickets and a Python script on Lighthouse to keep duplicate alerts out of Slack.<br>
+      <a href="https://github.com/TencentCloudDeveloperCenter/developer-cases/blob/main/cases/workbuddy-ticket-triage-lighthouse.md">Read the case</a> · <a href="https://github.com/TencentCloudDeveloperCenter/developer-cases/pull/1">View merged PR #1</a>
+    </td>
+  </tr>
+</table>
+
 ### Featured WorkBuddy cases
 
 - [Micron stock research — MD Shaghaf](https://github.com/TencentCloudDeveloperCenter/developer-cases/blob/main/cases/workbuddy-micron-stock-research.md)
