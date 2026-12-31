@@ -11,8 +11,9 @@ Explore [developer cases](https://github.com/TencentCloudDeveloperCenter/develop
 - [Micron stock research — MD Shaghaf](https://github.com/TencentCloudDeveloperCenter/developer-cases/blob/main/cases/workbuddy-micron-stock-research.md)
 - [India market-data MCP — Hari](https://github.com/TencentCloudDeveloperCenter/developer-cases/blob/main/cases/workbuddy-india-market-data-mcp.md)
 - [Hong Kong market-data audit — Joseph Chen](https://github.com/TencentCloudDeveloperCenter/developer-cases/blob/main/cases/workbuddy-hong-kong-market-data-audit.md)
+- [Support ticket triage and webhook filtering on Lighthouse — Kair Wang](https://github.com/TencentCloudDeveloperCenter/developer-cases/blob/main/cases/workbuddy-ticket-triage-lighthouse.md)
 
-These featured pages are team-curated summaries of public creator projects, with links to the originals. They are not presented as creator submissions or endorsements.
+[@kairwang01](https://github.com/kairwang01) contributed the Lighthouse case. Our team summarized the other three from public projects. Each case links to the original work. Inclusion does not imply endorsement by the creator.
 
 ## Feedback
 
